@@ -1,16 +1,16 @@
-## Hi there 👋
+### Dimas Sadewa
 
-<!--
-**dimas-sadewa/dimas-sadewa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student focused on **Network Engineering**, **network automation**, and **IT systems**. I build practical monitoring scripts, structured lab documentation, and web-based operational tools.
 
-Here are some ideas to get you started:
+#### Core Skills & Tools
+- **Networking & Simulation:** Cisco Packet Tracer, MikroTik, VLAN, Subnetting, Wireshark
+- **Automation & Scripting:** Python, Linux CLI, Git
+- **Web & IT Systems:** Laravel, PHP, MySQL, React, TypeScript, Tailwind CSS
+- **Embedded & IoT:** ESP32, Arduino, sensor & relay prototyping
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Currently Working On
+- **[netwatch](https://github.com/dimas-sadewa/netwatch)** — Lightweight Python CLI tool for network uptime monitoring, latency tracking, and automated alerts.
+
+#### Connect
+- LinkedIn: [linkedin.com/in/dimassadewa](https://linkedin.com/in/dimassadewa)
+- Email: dimassadewa2803@gmail.com
